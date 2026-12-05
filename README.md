@@ -1,11 +1,7 @@
-**Gymnatics – Gym & Fitness Website**
+# Gymnatics - Fitness Center Website
 
-Gymnatics is a modern and responsive gym website designed to promote fitness, health, and an active lifestyle. It provides information about gym services, workout programs, membership plans, and fitness activities through a clean and user-friendly interface.
+Multi-page static website (HTML & CSS) for a fitness center.
 
-Built with HTML and  CSS
+**Pages:** Home, About, Services, Plans, Trainers, Contact
 
-## Group Member 
-1. Muhammad Roshaan Ali ( 26F-0705 )
-2. Qasam Saleem ( 26F- 0551 )
-3. Mohammad  Ehsan Riaz ( 26F-0574 )
-
+**Group Members:** Member 1, Member 2, Member 3
